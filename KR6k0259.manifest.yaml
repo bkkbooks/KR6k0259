@@ -1,0 +1,497 @@
+canonical_identifier: bkk:krp/KR6k0259/v1
+canonical_location: https://kanripo.org/bkk/KR6k0259/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 沙彌律儀毗尼日用合參
+  identifiers:
+    alt_id:
+    - X60n1120
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X60/X60n1120.xml
+    old_id: X60n1120
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0259_000.yaml, hash: 'sha256:75a37825c9768c61aa53fc84ffec886eb40c94606d76a7af602476292f3ac4aa'}
+  - {seq: 1, filename: KR6k0259_001.yaml, hash: 'sha256:e8b3d7c5e89e5722a7b2fc9f8462bf188a15e2dc746ef08e6c64e7a32db432c2'}
+  - {seq: 2, filename: KR6k0259_002.yaml, hash: 'sha256:0aee7c8b297ebfac781d237d323fda4c763ce2bbfb2b8621fb34e8ea614b924e'}
+  - {seq: 3, filename: KR6k0259_003.yaml, hash: 'sha256:fc3069b50dba9004b0b3c8940ba3e2b7673ebceecccbcadf344a89e327db5a6e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0259_000.markers.yaml, hash: 'sha256:0da212f38a7d728c126e428c92ccb0de571c67e4a9611900d2166e12a77724c5'}
+  - {seq: 1, role: markers, filename: assets/KR6k0259_001.markers.yaml, hash: 'sha256:a2b83a62f334895932fd2337bc5191cbeb76cc6ecb5649d89df165e899806a90'}
+  - {seq: 2, role: markers, filename: assets/KR6k0259_002.markers.yaml, hash: 'sha256:ac065d9ba242e15958c52258d8e374941bec3f96c279854b23c2ec4befa5ba65'}
+  - {seq: 3, role: markers, filename: assets/KR6k0259_003.markers.yaml, hash: 'sha256:ebb08570610739f735e290ec54c97ad300ce33c06b8b8d9b59007b48034ada36'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6k0259_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1120-A 序言
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6k0259_X_000-mulu-2
+    span:
+    - front
+    - 365
+    - 365
+  label: No. 1120-B 自序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6k0259_X_000-mulu-3
+    span:
+    - front
+    - 1164
+    - 1164
+  label: 凡例
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0259_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 40796
+  label: 沙彌律儀毗尼日用合參卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0259_X_001-mulu-1
+    span:
+    - body
+    - 42
+    - 42
+  label: 標明題目
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0259_X_001-mulu-2
+    span:
+    - body
+    - 5276
+    - 5276
+  label: 戒律門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0259_X_001-mulu-3
+    span:
+    - body
+    - 7936
+    - 7936
+  label: 一曰不殺生
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0259_X_001-mulu-4
+    span:
+    - body
+    - 12642
+    - 12642
+  label: 二曰不盜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0259_X_001-mulu-5
+    span:
+    - body
+    - 17180
+    - 17180
+  label: 三曰不婬
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0259_X_001-mulu-6
+    span:
+    - body
+    - 21160
+    - 21160
+  label: 四曰不妄語
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0259_X_001-mulu-7
+    span:
+    - body
+    - 25072
+    - 25072
+  label: 五曰不飲酒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0259_X_001-mulu-8
+    span:
+    - body
+    - 27961
+    - 27961
+  label: 六曰不著香華鬘不香塗身
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0259_X_001-mulu-9
+    span:
+    - body
+    - 30115
+    - 30115
+  label: 七曰不歌舞倡伎不往觀聽
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0259_X_001-mulu-10
+    span:
+    - body
+    - 32388
+    - 32388
+  label: 八曰不坐高廣大牀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0259_X_001-mulu-11
+    span:
+    - body
+    - 35106
+    - 35106
+  label: 九曰不非時食
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0259_X_001-mulu-12
+    span:
+    - body
+    - 37325
+    - 37325
+  label: 十曰不捉持生像金銀寶物
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0259_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 51288
+  label: 沙彌律儀毗尼日用合參卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0259_X_002-mulu-1
+    span:
+    - body
+    - 42
+    - 42
+  label: 威儀門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0259_X_002-mulu-2
+    span:
+    - body
+    - 1116
+    - 1116
+  label: 敬大沙門第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0259_X_002-mulu-3
+    span:
+    - body
+    - 3015
+    - 3015
+  label: 事師第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0259_X_002-mulu-4
+    span:
+    - body
+    - 9647
+    - 9647
+  label: 隨師出行第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0259_X_002-mulu-5
+    span:
+    - body
+    - 10609
+    - 10609
+  label: 入眾第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0259_X_002-mulu-6
+    span:
+    - body
+    - 17786
+    - 17786
+  label: 入禪堂隨眾第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0259_X_002-mulu-7
+    span:
+    - body
+    - 21582
+    - 21582
+  label: 隨眾食第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0259_X_002-mulu-8
+    span:
+    - body
+    - 32492
+    - 32492
+  label: 禮拜第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0259_X_002-mulu-9
+    span:
+    - body
+    - 37693
+    - 37693
+  label: 聽法第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0259_X_002-mulu-10
+    span:
+    - body
+    - 39166
+    - 39166
+  label: 習學經典第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0259_X_002-mulu-11
+    span:
+    - body
+    - 46550
+    - 46550
+  label: 入寺院第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0259_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 32531
+  label: 沙彌律儀毗尼日用合參卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0259_X_003-mulu-1
+    span:
+    - body
+    - 42
+    - 42
+  label: 執作第十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0259_X_003-mulu-2
+    span:
+    - body
+    - 3739
+    - 3739
+  label: 入廁第十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0259_X_003-mulu-3
+    span:
+    - body
+    - 6214
+    - 6214
+  label: 入浴第十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0259_X_003-mulu-4
+    span:
+    - body
+    - 8964
+    - 8964
+  label: 睡臥第十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0259_X_003-mulu-5
+    span:
+    - body
+    - 11173
+    - 11173
+  label: 圍爐第十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0259_X_003-mulu-6
+    span:
+    - body
+    - 12180
+    - 12180
+  label: 在房中住第十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0259_X_003-mulu-7
+    span:
+    - body
+    - 13037
+    - 13037
+  label: 看病第十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0259_X_003-mulu-8
+    span:
+    - body
+    - 16131
+    - 16131
+  label: 到尼寺第十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0259_X_003-mulu-9
+    span:
+    - body
+    - 17034
+    - 17034
+  label: 至人家第十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0259_X_003-mulu-10
+    span:
+    - body
+    - 19503
+    - 19503
+  label: 省親第二十
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0259_X_003-mulu-11
+    span:
+    - body
+    - 20995
+    - 20995
+  label: 乞食第二十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0259_X_003-mulu-12
+    span:
+    - body
+    - 23166
+    - 23166
+  label: 入聚落第二十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0259_X_003-mulu-13
+    span:
+    - body
+    - 24526
+    - 24526
+  label: 市物第二十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0259_X_003-mulu-14
+    span:
+    - body
+    - 25440
+    - 25440
+  label: 凡所施行不得自用二十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0259_X_003-mulu-15
+    span:
+    - body
+    - 26943
+    - 26943
+  label: 參方第二十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0259_X_003-mulu-16
+    span:
+    - body
+    - 28233
+    - 28233
+  label: 衣鉢名相第二十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0259_X_003-mulu-17
+    span:
+    - body
+    - 31915
+    - 31915
+  label: No. 1120-C 補刊沙彌律儀合參跋
+  type: mulu
+  level: 1
+hash: sha256:b06199aa4f962f39625a04e87b8d1d2fdac87d8a80acb53719a2cb057bc7fa0f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
